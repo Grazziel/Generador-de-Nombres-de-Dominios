@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "start": "vite",
+    "run:node": "node app.js",
     "build": "vite build",
     "preview": "vite preview"
   },
